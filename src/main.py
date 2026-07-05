@@ -127,7 +127,7 @@ def eye_aspect_ratio(landmarks, eye_points):
 
 def load_background_image():
     bg_url = "https://img.freepik.com/free-photo/doctor-with-stethoscope-hands-hospital-background_1423-1.jpg"
-    bg_path = "doctor_patient_bg.jpg"
+    bg_path = "assets\doctor_patient_bg.jpg"
     
     if not os.path.exists(bg_path):
         try:
