@@ -1,0 +1,12 @@
+# Virtual Environment
+myenv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
